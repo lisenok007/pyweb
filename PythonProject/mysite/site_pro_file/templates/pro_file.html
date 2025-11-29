@@ -1,0 +1,11 @@
+    {% extends 'base.html' %}
+    {% block title %}Profile{% endblock %}
+
+{% block content %}
+    <h1>Профиль {{ username }}</h1>
+    <h3>Возраст: {{ age }}</h3>
+    <h3>Биография: {{ bio }}</h3>
+    <h3>Настроение: {{ emotion }}</h3>
+    <h3>Статус: {{ status }}</h3>
+    <h3>Время: {{ greeting }}</h3>
+{% endblock %}
